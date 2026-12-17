@@ -34,3 +34,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The first Vercel deployment is intentionally deferred until authentication is in place, so the learning site is not published without its access controls.
 
 After authentication is ready, import this GitHub repository through Vercel's **New Project** flow. Keep the detected Next.js framework and project root, then add the required environment variables in Vercel before deploying. Vercel can create preview deployments for branch pushes and production deployments from the configured production branch.
+
+## Supabase Auth
+
+The Supabase project's **Allow new users to sign up** setting is disabled. The project owner will create student accounts manually. Keep project passwords and API keys out of this public repository.
