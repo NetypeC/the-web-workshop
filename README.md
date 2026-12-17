@@ -31,6 +31,6 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The first Vercel deployment is intentionally deferred until authentication is in place, so the learning site is not published without its access controls.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+After authentication is ready, import this GitHub repository through Vercel's **New Project** flow. Keep the detected Next.js framework and project root, then add the required environment variables in Vercel before deploying. Vercel can create preview deployments for branch pushes and production deployments from the configured production branch.
